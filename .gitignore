@@ -1,0 +1,14 @@
+/vendor/
+/drivers/
+composer.lock
+.phpunit.result.cache
+.phpunit.cache/
+*.log
+.DS_Store
+.idea/
+.vscode/
+.kiro/
+*.swp
+test.php
+debug_*.html
+debug_*.txt
